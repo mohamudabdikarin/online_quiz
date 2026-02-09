@@ -28,7 +28,7 @@ const { protect, authorize } = require('../middleware/auth-middleware');
 
 // Protected routes for admins
 router.use(protect);
-router.use(authorize('Admin'));
+router.use(authorize('admin'));
 
 // Stats
 router.get('/stats', getStats);

@@ -6,13 +6,13 @@ import 'dart:convert';
 class ApiService {
   final Dio _dio = Dio();
   
-  // Dynamic URL based on platform
+  // Production backend URL
   static String get baseUrl {
     if (kIsWeb) {
-      return 'http://localhost:5000/api';
+      return 'https://quiz-app-backend-4vph.onrender.com/api';
     } else {
-      // Android Emulator IP (10.0.2.2)
-      return 'http://10.0.2.2:5000/api';
+      // Mobile apps (Android/iOS) - use production URL
+      return 'https://quiz-app-backend-4vph.onrender.com/api';
     }
   }
 

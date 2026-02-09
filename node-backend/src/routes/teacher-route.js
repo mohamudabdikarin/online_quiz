@@ -29,7 +29,7 @@ const { protect, authorize } = require('../middleware/auth-middleware');
 
 // Protected routes for teachers
 router.use(protect);
-router.use(authorize('Teacher', 'Admin'));
+router.use(authorize('teacher', 'admin'));
 
 router.get('/dashboard', getDashboard);
 router.post('/quizzes', createQuiz);

@@ -1,16 +1,93 @@
-# mobile_app
+# Quiz App - Flutter Mobile & Web
 
-A new Flutter project.
+## ✅ Configuration Complete
 
-## Getting Started
+Your app is configured and ready to build!
 
-This project is a starting point for a Flutter application.
+**Backend**: https://quiz-app-backend-4vph.onrender.com
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🚀 Quick Start
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Build APK + Web (One Command)
+
+**Linux/Mac:**
+```bash
+./build_all.sh
+```
+
+**Windows:**
+```bash
+build_all.bat
+```
+
+---
+
+## 📱 Build APK Only
+
+**Linux/Mac:**
+```bash
+./build_android.sh
+```
+
+**Windows:**
+```bash
+build_android.bat
+```
+
+**Output:** `build/app/outputs/flutter-apk/app-release.apk`
+
+---
+
+## 🌐 Build Web Only
+
+**Linux/Mac:**
+```bash
+./build_web.sh
+```
+
+**Windows:**
+```bash
+build_web.bat
+```
+
+**Output:** `build/web/`
+
+---
+
+## 🌍 Deploy Web
+
+1. Build: `flutter build web --release`
+2. Go to: https://app.netlify.com/drop
+3. Drag `build/web` folder
+4. Get instant URL!
+
+---
+
+## 📖 Documentation
+
+- **START_HERE.md** - Quick start guide
+- **BUILD_AND_DEPLOY.md** - Detailed instructions
+- **FLUTTER_DEPLOYMENT.md** - All deployment options
+
+---
+
+## 🎯 What You Get
+
+- ✅ Android APK (direct install)
+- ✅ Web app (works everywhere)
+- ✅ Connected to live backend
+- ✅ MongoDB Atlas database
+
+---
+
+## 🆘 Need Help?
+
+Run: `flutter doctor`
+
+Check: `START_HERE.md`
+
+---
+
+Ready to build? Run `./build_all.sh` (or `.bat` on Windows)! 🚀

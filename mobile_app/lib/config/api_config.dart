@@ -1,8 +1,6 @@
 class ApiConfig {
-  // IMPORTANT: Replace this with your deployed backend URL after deployment
-  // For local testing: 'http://localhost:5000' or 'http://10.0.2.2:5000' (Android emulator)
-  // For production: 'https://your-app-name.onrender.com' or your deployed URL
-  static const String baseUrl = 'http://localhost:5000';
+  // Production backend URL
+  static const String baseUrl = 'https://quiz-app-backend-4vph.onrender.com';
   
   // API base path
   static const String apiUrl = '$baseUrl/api';

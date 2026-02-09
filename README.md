@@ -1,6 +1,12 @@
 # QuickMaster: Online Quiz & Exam System
 
-QuickMaster is a comprehensive, modern web application designed for educational institutions to manage quizzes and exams efficiently. It provides a seamless experience for administrators, teachers, and students, featuring a robust backend and a premium, responsive frontend.
+QuickMaster is a comprehensive, modern application designed for educational institutions to manage quizzes and exams efficiently. It provides a seamless experience for administrators, teachers, and students, featuring a robust backend and a premium, responsive mobile app.
+
+## 🌐 Live Deployment
+
+- **Backend API**: https://quiz-app-backend-4vph.onrender.com
+- **Database**: MongoDB Atlas (Cloud)
+- **Mobile App**: Flutter (Android/iOS/Web)
 
 ## 🚀 Key Features
 
@@ -28,43 +34,95 @@ QuickMaster is a comprehensive, modern web application designed for educational 
 
 ## 🛠️ Tech Stack
 
-- **Frontend**: React.js (Vite), Tailwind CSS, Framer Motion (Animations), Heroicons.
-- **Backend**: PHP (7.4+), RESTful API Architecture.
-- **Database**: MySQL.
-- **Server**: Compatible with XAMPP, or any Apache/Nginx environment.
+- **Mobile App**: Flutter, Riverpod (State Management), Dio (HTTP Client)
+- **Backend**: Node.js, Express.js, RESTful API
+- **Database**: MongoDB Atlas (Cloud)
+- **Hosting**: Render.com (Backend), Firebase/Netlify (Frontend)
 
-## ⚙️ Installation & Setup
+## ⚙️ Quick Start
 
-### Prerequisites
-- XAMPP or any local PHP server.
-- Node.js installed for frontend development.
+### 🎯 Deploy Your Own Instance
 
-### Backend Setup
-1. Clone the repository to your `htdocs` folder.
-2. Import the database schema:
-   - Open phpMyAdmin.
-   - Create a database named `online_quiz_exam_system`.
-   - Import the `backend/database/database.sql` file.
-3. Configure the database connection in `backend/api/config/database.php` if necessary.
+#### Backend (Already Deployed)
+Your backend is live at: https://quiz-app-backend-4vph.onrender.com
 
-### Frontend Setup
-1. Navigate to the `frontend` directory:
-   ```bash
-   cd frontend
-   ```
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the development server:
-   ```bash
-   npm run dev
-   ```
+To deploy your own:
+```bash
+cd node-backend
+# See DEPLOYMENT_GUIDE.md for detailed instructions
+```
+
+#### Mobile App
+
+**Option 1: Web (Fastest)**
+```bash
+cd mobile_app
+flutter build web --release
+
+# Deploy to Netlify (drag & drop build/web folder)
+# Or Firebase: firebase deploy
+```
+
+**Option 2: Android APK**
+```bash
+cd mobile_app
+flutter build apk --release
+# Share: build/app/outputs/flutter-apk/app-release.apk
+```
+
+**Option 3: App Stores**
+```bash
+# Android: flutter build appbundle --release
+# iOS: flutter build ios --release
+# See mobile_app/FLUTTER_DEPLOYMENT.md for details
+```
+
+### 🧪 Test Locally
+
+**Backend:**
+```bash
+cd node-backend
+npm install
+npm run dev
+```
+
+**Flutter App:**
+```bash
+cd mobile_app
+flutter pub get
+flutter run
+```
+
+## 📚 Documentation
+
+- **Backend Deployment**: [DEPLOYMENT_GUIDE.md](DEPLOYMENT_GUIDE.md)
+- **Flutter Deployment**: [mobile_app/FLUTTER_DEPLOYMENT.md](mobile_app/FLUTTER_DEPLOYMENT.md)
+- **API Documentation**: Check backend routes in `node-backend/src/routes/`
+
+## 🔧 Configuration
+
+### Backend Environment Variables
+```env
+MONGODB_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+PORT=5000
+NODE_ENV=production
+```
+
+### Flutter API Configuration
+Edit `mobile_app/lib/core/network/api_service.dart`:
+```dart
+static String get baseUrl {
+  return 'https://your-backend-url.com/api';
+}
+```
 
 ## 🎨 UI/UX Features
-- **Dark Mode Support**: Fully responsive design that respects system preferences.
-- **Premium Aesthetics**: Glassmorphism effects, smooth transitions, and vibrant color palettes.
-- **Mobile Friendly**: Optimized for tablets and smartphones.
+- **Modern Flutter UI**: Material Design with custom theming
+- **Dark Mode Support**: Fully responsive design
+- **Cross-Platform**: Works on Android, iOS, and Web
+- **Smooth Animations**: Premium user experience
+- **Offline Support**: Local data caching with SharedPreferences
 
 ## 👥 Development Team
 
